@@ -11,10 +11,9 @@
 
 {{ if eq .chezmoi.os "darwin" -}}
 # kitty's font. Linux gets it from the distro; a user-level install needs no admin.
-["Library/Fonts/JetBrainsMono"]
+["Library/Fonts"]
     type = "archive"
     url = "https://github.com/JetBrains/JetBrainsMono/releases/download/v2.304/JetBrainsMono-2.304.zip"
-    exact = true
     stripComponents = 2
     include = ["fonts", "fonts/ttf", "fonts/ttf/*.ttf"]
 {{- end }}
